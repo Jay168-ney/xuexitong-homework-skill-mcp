@@ -1,0 +1,30 @@
+{
+  "name": "chaoxing-mcp",
+  "version": "1.0.0",
+  "description": "学习通（超星）本地 MCP：抓取课程/作业信息并可控提交，默认只读、出站白名单、密钥脱敏、无文件操作工具。",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "chaoxing-mcp": "src/index.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "smoke": "node test/smoke.mjs",
+    "selftest": "node test/selftest.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "chaoxing",
+    "xuexitong",
+    "homework"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.6.5"
+  }
+}

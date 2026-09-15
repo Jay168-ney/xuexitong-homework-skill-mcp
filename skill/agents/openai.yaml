@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习通作业"
+  short_description: "查待办、解题、按题型要求提交并归档学习通作业"
+  default_prompt: "检查学习通近 7 天还没完成的作业，做完并提交"

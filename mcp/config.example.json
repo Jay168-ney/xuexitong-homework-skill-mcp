@@ -1,0 +1,13 @@
+{
+  "_comment": "把本文件复制到 %USERPROFILE%\\.chaoxing-mcp\\config.json 后按需修改。默认只读。",
+  "allowSubmit": false,
+  "allowFileWrite": true,
+  "workDir": "D:\\homework-output",
+  "allowRawFetch": true,
+  "allowInsecureHttp": true,
+  "auditLog": true,
+  "maxRequestsPerMinute": 30,
+  "timeoutMs": 20000,
+  "username": "",
+  "password": ""
+}
