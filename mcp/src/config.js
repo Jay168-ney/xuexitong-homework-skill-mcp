@@ -33,7 +33,7 @@ const DEFAULTS = {
    */
   allowInsecureHttp: true,
   /** 作业产物根目录：每个作业一个以“作业名称”命名的子文件夹。 */
-  workDir: 'D:\\homework-output',
+  workDir: './xuexitong-output',
   /** 写审计日志（不含任何密钥）。 */
   auditLog: true,
   /** 每分钟最大外部请求数，防止把自己账号刷爆。 */
@@ -141,7 +141,7 @@ export function writeExampleConfigIfMissing() {
     _comment: '只读模式默认开启。如需提交作业，把 allowSubmit 改成 true，并仍要每次显式 confirm。',
     allowSubmit: false,
     allowFileWrite: true,
-    workDir: 'D:\\homework-output',
+    workDir: './xuexitong-output',
     allowRawFetch: true,
     allowInsecureHttp: true,
     auditLog: true,

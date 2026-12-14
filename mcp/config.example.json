@@ -2,7 +2,7 @@
   "_comment": "把本文件复制到 %USERPROFILE%\\.chaoxing-mcp\\config.json 后按需修改。默认只读。",
   "allowSubmit": false,
   "allowFileWrite": true,
-  "workDir": "D:\\homework-output",
+  "workDir": "./xuexitong-output",
   "allowRawFetch": true,
   "allowInsecureHttp": true,
   "auditLog": true,
