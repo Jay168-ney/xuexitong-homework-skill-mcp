@@ -3,7 +3,7 @@
  *
  * 这个模块是唯一会写/动文件的地方，规则全部写死在代码里：
  *
- *  1. 只能在 workDir（默认 D:\homework-output）之内操作，任何越界路径直接抛错。
+ *  1. 只能在 workDir（默认 ./xuexitong-output）之内操作，任何越界路径直接抛错。
  *  2. 删除能力只作用于「本 MCP 自己创建、且登记在 .mcp-manifest.json 里」的文件。
  *     你原有的文件、别人创建的文件、没有登记的文件，代码层面根本没有删除入口。
  *  3. 清理默认只列出清单（dryRun），真正执行需要 confirm=true 且 confirmFolder 与文件夹名完全一致。

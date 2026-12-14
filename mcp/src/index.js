@@ -741,7 +741,7 @@ server.registerTool(
   {
     title: '查看作业工作区',
     description:
-      '列出作业根目录（默认 D:\\homework-output）下的所有文件夹：哪些是本 MCP 创建的工作区、各有多少保留文件与可清理临时文件。' +
+      '列出作业根目录（默认 ./xuexitong-output）下的所有文件夹：哪些是本 MCP 创建的工作区、各有多少保留文件与可清理临时文件。' +
       '只读，不会改动任何东西。',
     inputSchema: {},
     annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false },

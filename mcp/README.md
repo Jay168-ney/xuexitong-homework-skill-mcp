@@ -105,7 +105,7 @@ cx_status                 →  看是否已登录、当前是否只读模式
 cx_list_courses           →  拿到 courseId + classId
 cx_list_homework          →  作业清单：标题 / 状态 / 剩余时间 + 每次作业的 taskUrl
 cx_get_homework           →  题目 + 选项 + 附件/图片 + 每道题的真实字段名
-cx_homework_workspace     →  在 D:\homework-output 下用作业名称建文件夹，写“作业信息.md”备注
+cx_homework_workspace     →  在 ./xuexitong-output 下用作业名称建文件夹，写“作业信息.md”备注
 cx_write_homework_file    →  把答案/过程写进去（keep=false 的标为临时文件）
 cx_homework_cleanup       →  先 dryRun 审核清单，确认后再清理临时文件
 cx_save_answers           →  把答案草稿存到本地，先自己检查一遍
@@ -178,7 +178,7 @@ node tools/browser-login.cjs          # 打开独立 Edge 窗口，登录后自�
 
 ## 7.1 作业产物与清理规则（重要）
 
-作业产物统一放在 `D:\homework-output\<作业名称>\`，文件夹名就是作业名称，里面还会自动生成一份
+作业产物统一放在 `./xuexitong-output\<作业名称>\`，文件夹名就是作业名称，里面还会自动生成一份
 `作业信息.md` 作为备注（课程 ID、作业 ID、截止时间、提交状态、归档时间）。
 
 一次作业的标准动作：
@@ -284,7 +284,7 @@ node tools/tomcat-run.cjs stop  <CATALINA_HOME>
 ├── audit.log       # 审计日志（无密钥）
 └── answers\        # 你主动保存的答案草稿
 
-D:\homework-output\                      # 作业产物根目录（可在 config.json 里改 workDir）
+./xuexitong-output/                  # 作业产物根目录（可在 config.json 里改 workDir）
 └── <作业名称>\                      # 每次作业一个文件夹，名字就是作业名称
     ├── 作业信息.md                  # 自动生成的备注：课程/作业 ID/截止时间/状态
     ├── 答案.md ...                  # 你标记为 keep=true 的产物（不会被清理）
